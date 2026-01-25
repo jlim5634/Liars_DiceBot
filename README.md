@@ -28,6 +28,8 @@ This bot participates in the game by communicating with the Dealer through a soc
 
 ### Compile
 javac DiceClient.java
+
+###Run
 java DiceClient <DealerIpAddress> <DealerPort>
 
 
